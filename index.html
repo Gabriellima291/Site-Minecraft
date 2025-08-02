@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Servidores CrosbyGold</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="left-header">
+      <div class="logo">
+        <img src="logo.png" alt="Logo CrosbyGold" />
+      </div>
+      <nav>
+      <a href="#" id="server-list-btn">Lista de Servidores</a>
+      </nav>
+    </div>
+    <div class="social-links">
+      <a href="https://discord.com" target="_blank"><i class="fa-brands fa-discord"></i></a>
+      <a href="https://youtube.com" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+      <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </header>
+
+  <div class="container">
+    <h1>Servidor CrosbyGold</h1>
+    <div id="server-status-container">
+        <span id="status-indicator" class="online"></span>
+        <span id="server-status">Carregando status do servidor...</span>
+    </div>
+    <div class="ip-box">
+      <span id="server-ip">armamc.com</span>
+      <button class="copy-btn" onclick="copyIP()">
+        <i class="fa-solid fa-copy"></i> Copiar
+      </button>
+      <div id="copyMessage" class="copy-msg">IP copiado!</div>
+    </div>
+
+    <div class="cards-container">
+      <div class="java-card" data-edition="java">
+        <h2><i class="fa-solid fa-desktop"></i> Acessar usando Java</h2>
+        <p>Saiba como acessar usando a versão Java Edition.</p>
+        <button class="java-btn">Ver instruções</button>
+      </div>
+
+      <div class="bedrock-card" data-edition="bedrock">
+        <h2><i class="fa-solid fa-mobile-screen-button"></i> Acessar usando Bedrock</h2>
+        <p>Saiba como acessar usando a versão Bedrock Edition.</p>
+        <button class="bedrock-btn">Ver instruções</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="serverListModal" class="modal">
+    <div class="modal-content wide">
+      <span class="close-btn">&times;</span>
+      <h2><i class="fa-solid fa-list"></i> Lista de Servidores</h2>
+      <div id="serverListBody" class="modal-body-scrollable">
+        <p>Carregando lista de servidores...</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 CrosbyGold. Todos os direitos reservados.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
